@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="logo">LOGO</div>
+        <div class="search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" placeholder="e.g Search">
+        </div>
+        <button class="add">Add Product</button>
+    </div>
+
+    <div class="products">
+    </div>
+
+    <div class="addForm hidden">
+        <div class="overlay"></div>
+         <form>
+            <div class="field">
+                <label for="Title">Title</label>
+                <input type="text" id="Title">
+            </div>
+            <div class="field">
+                <label for="Description">Description</label>
+                <input type="text" id="Description">
+            </div>
+            <div class="field">
+                <label for="Image">Image</label>
+                <input type="text" id="Image">
+            </div>
+            <div class="field">
+                <label for="Price">Price</label>
+                <input type="text" id="Price">
+            </div>
+
+            <div class="form-controller">
+                <button class="cancel add">Cancel</button>
+                <button class="save add">Save</button>
+
+            </div>
+         </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
